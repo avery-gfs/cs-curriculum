@@ -793,12 +793,12 @@ for game in games:
 ## Updating Stats
 
 ```py
-{ "away_team": "Dallas Cowboys", "away_score": 20, "home_team": "Philadelphia Eagles", "home_score": 24 }
-```
-
-```py
-stats["Philadelphia Eagles"].addStats(24, 20)
-stats["Dallas Cowboys"].addStats(20, 24)
+{
+    "away_team": "Dallas Cowboys",
+    "away_score": 20,
+    "home_team": "Philadelphia Eagles",
+    "home_score": 24,
+}
 ```
 
 <<<
@@ -849,12 +849,12 @@ Dallas Cowboys
 ---
 
 ```py
-{ "away_team": "Philadelphia Eagles", "away_score": 20, "home_team": "Kansas City Chiefs", "home_score": 17 }
-```
-
-```py
-stats["Kansas City Chiefs"].addStats(17, 20)
-stats["Philadelphia Eagles"].addStats(20, 17)
+{
+    "away_team": "Philadelphia Eagles",
+    "away_score": 20,
+    "home_team": "Kansas City Chiefs",
+    "home_score": 17,
+}
 ```
 
 <<<
@@ -957,7 +957,7 @@ team.csvRow()
 ...
 
 ```
-Philadelphia Eagles,11,6,0,0.647,379,325,17,22.3,19.1
+Philadelphia Eagles,17,11,6,0,0.647,379,325,22.3,19.1
 ```
 
 - Win percent: 3 decimal places (`:.3f`)
@@ -1141,11 +1141,9 @@ shape: (272, 3)
 └──────────────────────┴────────┴─────────┘
 ```
 
-## Away Results
-
 How would we make `awayResults`?
 
-...
+## Away Results
 
 ```py
 awayResults = games.select(
@@ -1154,8 +1152,6 @@ awayResults = games.select(
     pl.col("home_score").alias("allowed"),
 )
 ```
-
-...
 
 ```
 shape: (272, 3)
