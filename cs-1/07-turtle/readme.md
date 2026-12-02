@@ -56,33 +56,7 @@ turtle.done()
 
 <img src="/assets/turtle-square.png" height="400px" />
 
-## Demo: Square Loop
-
-```py
-import turtle
-
-turtle.shape("turtle")
-
-turtle.pencolor("purple")
-
-sides = 0
-
-while sides < 4:
-    turtle.forward(100)
-    turtle.left(90)
-    sides += 1
-
-turtle.hideturtle()
-turtle.done()
-```
-
-///
-
-...
-
-<img src="/assets/turtle-square-loop.png" height="400px" />
-
-## Demo: Hexagon
+## Demo: Hex Loop
 
 ```py
 import turtle
@@ -106,7 +80,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-hex.png" height="400px" />
+<img src="/assets/turtle-hex-loop.png" height="400px" />
 
 ## Demo: Staircase
 
@@ -188,32 +162,6 @@ turtle.done()
 
 <img src="/assets/turtle-star.png" height="400px" />
 
-## Demo: Big Star
-
-```py
-import turtle
-
-turtle.shape("turtle")
-
-sides = 0
-turtle.speed(40)
-turtle.backward(100)
-
-while sides < 24:
-    turtle.forward(200)
-    turtle.right(165)
-    sides += 1
-
-turtle.hideturtle()
-turtle.done()
-```
-
-///
-
-...
-
-<img src="/assets/turtle-big-star.png" height="400px" />
-
 ## Demo: Sparkle
 
 ```py
@@ -224,11 +172,11 @@ turtle.shape("turtle")
 sides = 0
 turtle.backward(40)
 
-while sides < 12:
+while sides < 8:
     turtle.forward(40)
     turtle.left(110)
     turtle.forward(40)
-    turtle.right(140)
+    turtle.right(155)
     sides += 1
 
 turtle.hideturtle()
@@ -241,36 +189,7 @@ turtle.done()
 
 <img src="/assets/turtle-sparkle.png" height="400px" />
 
-## Demo: Filled Square
-
-```py
-import turtle
-
-turtle.shape("turtle")
-
-turtle.fillcolor("orange")
-turtle.begin_fill()
-
-sides = 0
-
-while sides < 4:
-    turtle.forward(100)
-    turtle.left(90)
-    sides += 1
-
-turtle.end_fill()
-
-turtle.hideturtle()
-turtle.done()
-```
-
-///
-
-...
-
-<img src="/assets/turtle-filled-square.png" height="400px" />
-
-## Demo: Filled Overlap
+## Demo: Fill
 
 ```py
 import turtle
@@ -301,7 +220,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-filled-overlap.png" height="400px" />
+<img src="/assets/turtle-fill.png" height="400px" />
 
 ## Demo: Initials
 
