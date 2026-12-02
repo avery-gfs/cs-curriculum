@@ -82,23 +82,21 @@ turtle.done()
 
 <img src="/assets/turtle-hex-loop.png" height="400px" />
 
-## Demo: Dashed Line
+## Demo: Staircase
 
 ```py
 import turtle
 
 turtle.shape("turtle")
 
-turtle.teleport(-200, 0)
+turtle.teleport(-150, -150)
 steps = 0
 
-while steps < 20:
-    if steps % 2 == 0:
-        turtle.pendown()
-    else:
-        turtle.penup()
-
-    turtle.forward(20)
+while steps < 6:
+    turtle.setheading(90)
+    turtle.forward(50)
+    turtle.setheading(0)
+    turtle.forward(50)
     steps += 1
 
 turtle.hideturtle()
@@ -109,7 +107,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-dashed.png" width="700px" />
+<img src="/assets/turtle-staircase.png" height="400px" />
 
 ## Demo: Star
 
