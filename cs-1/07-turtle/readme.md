@@ -54,7 +54,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-square.png" height="400px" />
+<img src="/assets/turtle-square.gif" height="400px" />
 
 ## Demo: Hex Loop
 
@@ -80,7 +80,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-hex-loop.png" height="400px" />
+<img src="/assets/turtle-hex-loop.gif" height="400px" />
 
 ## Demo: Staircase
 
@@ -107,7 +107,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-staircase.png" height="400px" />
+<img src="/assets/turtle-staircase.gif" height="400px" />
 
 ## Demo: Star
 
@@ -131,7 +131,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-star.png" height="400px" />
+<img src="/assets/turtle-star.gif" height="400px" />
 
 ## Demo: Sparkle
 
@@ -158,7 +158,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-sparkle.png" height="400px" />
+<img src="/assets/turtle-sparkle.gif" height="400px" />
 
 ## Demo: Fill
 
@@ -191,7 +191,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-fill.png" height="400px" />
+<img src="/assets/turtle-fill.gif" height="400px" />
 
 ## Demo: Initials
 
@@ -232,7 +232,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-initials.png" height="400px" />
+<img src="/assets/turtle-initials.gif" height="400px" />
 
 ## Demo: Face Arcs
 
@@ -265,7 +265,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-face-arcs.png" height="400px" />
+<img src="/assets/turtle-face-arcs.gif" height="400px" />
 
 ## Demo: Random Walk
 
@@ -303,7 +303,7 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-random-walk.png" height="400px" />
+<img src="/assets/turtle-random-walk.gif" height="400px" />
 
 ## Demo: Circle Gradient
 
@@ -334,4 +334,43 @@ turtle.done()
 
 ...
 
-<img src="/assets/turtle-circle-gradient.png" height="400px" />
+<img src="/assets/turtle-circle-gradient.gif" height="400px" />
+
+## Demo: Fractal
+
+```py
+import turtle
+
+turtle.shape("turtle")
+turtle.speed(0)
+
+
+def edge(size):
+    if size <= 8:
+        turtle.forward(size)
+    else:
+        edge(size / 3)
+        turtle.left(60)
+        edge(size / 3)
+        turtle.right(120)
+        edge(size / 3)
+        turtle.left(60)
+        edge(size / 3)
+
+
+turtle.teleport(-128, 64)
+edge(256)
+turtle.right(120)
+edge(256)
+turtle.right(120)
+edge(256)
+
+turtle.hideturtle()
+turtle.done()
+```
+
+///
+
+...
+
+<img src="/assets/turtle-fractal.gif" height="400px" />
