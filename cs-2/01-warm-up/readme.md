@@ -191,6 +191,8 @@ XXX
 X
 ```
 
+<<<
+
 ...
 
 ```py
@@ -205,6 +207,8 @@ for n in numbers:
     print(row)
 ```
 
+<<<
+
 ```py
 numbers = [1, 4, 2, 7, 3, 1]
 
@@ -214,6 +218,8 @@ for n in numbers:
    
     print()
 ```
+
+<<<
 
 ```py
 numbers = [1, 4, 2, 7, 3, 1]
