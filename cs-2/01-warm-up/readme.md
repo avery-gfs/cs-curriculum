@@ -1,25 +1,5 @@
 # Warm Up
 
-## Setup
-
-- Find a partner
-
-- Get ready to run Python code (you can use pickcode.io)!
-
-- Write and run a test program
-
-  ```py
-  print("Hello world!")
-  ```
-
-## Relay
-
-- One person can see the referencecode (not allowed to type!)
-
-- One person can type code (not allowed to see reference code!)
-
-- See who can recreate the reference program the fastest!
-
 ## What is CS 2?
 
 **CS 2: Data Processing and Practical Applications**
@@ -69,6 +49,103 @@ points allowed per game: 30.1
 ...
 ```
 
+## Functions Review
+
+https://www.w3schools.com/python/python_functions.asp
+
+```py
+def greeting(name, school):
+    return f"Hello {name} from {school}!"
+```
+
+...
+
+What are `name` and `school` called here?
+
+...
+
+**Parameters**
+
+...
+
+How do we **call** a function?
+
+...
+
+```py
+greeting("Avery", "gfs")
+```
+
+...
+
+```py
+"Hello Avery from gfs!"
+```
+
+...
+
+What are `"Avery"` and `"gfs"` called here?
+
+...
+
+**Arguments**
+
+---
+
+Write a function named `average` that takes a list of numbers as an argument,
+and returns the average of those numbers.
+
+...
+
+```py
+def average(numbers):
+    total = 0
+
+    for n in numbers:
+        total += n
+
+    return total / len(numbers)
+```
+
+...
+
+```py
+average([1, 4, 2, 7, 3, 1])
+```
+
+...
+
+```py
+3.0
+```
+
+## Early returns
+
+Write a function named `smallest` that takes two numbers as arguments and
+returns the smaller of the two numbers.
+
+...
+
+```py
+def smallest(a, b):
+    if a < b:
+        return a
+
+    return b
+```
+
+...
+
+```py
+smallest(3, 4)
+```
+
+...
+
+```py
+3
+```
+
 ## Problem: Horizontal Bar Chart
 
 Given a list of integers each greater than zero, generate a horizontal bar chart
@@ -99,6 +176,17 @@ XXXXXX
 
 ## Solutions
 
+```
+X
+XXXX
+XX
+XXXXXXX
+XXX
+X
+```
+
+...
+
 ```py
 numbers = [1, 4, 2, 7, 3, 1]
 
@@ -111,17 +199,6 @@ for n in numbers:
     print(row)
 ```
 
-```
-X
-XXXX
-XX
-XXXXXXX
-XXX
-X
-```
-
----
-
 ```py
 numbers = [1, 4, 2, 7, 3, 1]
 
@@ -132,17 +209,6 @@ for n in numbers:
     print()
 ```
 
-```
-X
-XXXX
-XX
-XXXXXXX
-XXX
-X
-```
-
----
-
 ```py
 numbers = [1, 4, 2, 7, 3, 1]
 
@@ -150,14 +216,7 @@ for n in numbers:
     print("X" * n)
 ```
 
-```
-X
-XXXX
-XX
-XXXXXXX
-XXX
-X
-```
+...
 
 There are many ways to solve this problem; that's what makes CS beautiful!
 
@@ -170,3 +229,11 @@ https://www.w3schools.com/python/python_getstarted.asp
 Practice problems:
 
 https://www.w3schools.com/python/python_exercises.asp
+
+## Relay
+
+- One person can see the referencecode (not allowed to type!)
+
+- One person can type code (not allowed to see reference code!)
+
+- See who can recreate the reference program the fastest!
