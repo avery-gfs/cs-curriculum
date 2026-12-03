@@ -21,7 +21,7 @@ Las Vegas Raiders,20,New England Patriots,13
 ...
 ```
 
----
+...
 
 ```
 name:                    Philadelphia Eagles
