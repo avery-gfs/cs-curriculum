@@ -180,58 +180,6 @@ For the numbers `[1, 4, 2, 7, 3, 1]` the output should be:
 XXXXXX
 ```
 
-## Solutions
-
-```
-X
-XXXX
-XX
-XXXXXXX
-XXX
-X
-```
-
-<<<
-
-...
-
-```py
-numbers = [1, 4, 2, 7, 3, 1]
-
-for n in numbers:
-    row = ""
-
-    for j in range(n):
-        row += "X"
-   
-    print(row)
-```
-
-<<<
-
-```py
-numbers = [1, 4, 2, 7, 3, 1]
-
-for n in numbers:
-    for j in range(n):
-        print("X", end="")
-   
-    print()
-```
-
-<<<
-
-```py
-numbers = [1, 4, 2, 7, 3, 1]
-
-for n in numbers:
-    print("X" * n)
-```
-
-...
-
-There are many ways to solve this problem; that's what makes CS beautiful!
-
 ## Python practice
 
 Language reference:
