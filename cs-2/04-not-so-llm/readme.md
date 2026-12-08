@@ -26,10 +26,6 @@ spoke fancy curtseying as you're falling through the air do you think you
 could manage it and what an ignorant little girl she'll think me for asking
 no it'll never do to ask perhaps i shall see it written up somewhere . down
 down down . there was nothing else to do so alice soon began talking again .
-dinah'll miss me very much to-night i should think dinah was the cat . i hope
-they'll remember her saucer of milk at tea-time . dinah my dear i wish you
-were down here with me there are no mice in the air i'm afraid but you might
-catch a bat and that's very like a mouse you know .
 ```
 
 ## Problem: Language Model
