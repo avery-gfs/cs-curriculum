@@ -47,18 +47,18 @@ Focus on ideas, challenges, solutions, and impacts.
 - Clearly identify the problem or idea behind your work
 - Highlight why your work is important or meaningful
 - Narrow down technical discussion to 1 or 2 key points
-- Prefer metaphors or examples over abstract technical descriptions
+- Prefer metaphors and scenarios over abstract technical descriptions
 
 ### Slides
 
 - Avoid text-heavy slides
 - Prefer lists, diagrams, and images, over paragraphs of text
 - Use screenshots to present code
-- Consider using screen recordings in place of live demos
+- Consider using screen recordings instead of live demos
 
 ### Setup
 
-- Make sure your demo works and is bug-free
+- Make sure your demos work and are bug-free
 - Do any necessary setup before the talk starts
 
 ## Things for Avery to Remember
