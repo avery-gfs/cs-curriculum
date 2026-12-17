@@ -67,3 +67,5 @@ Focus on ideas, challenges, solutions, and impacts.
 - Leave enought time for setup and questions
 - Don't do presentations on the last day of the semester
 - Have students submit slides
+- Have students make planning slides
+- Distinguish between planning slides and presentation slides
