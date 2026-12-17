@@ -23,10 +23,10 @@ _(Be prepated to present on any of these days)_
 
 _Don't focus on the code; focus on:_
 
-- Ideas
-- Challenges
-- Solutions
-- Impacts
+- _Ideas_
+- _Challenges_
+- _Solutions_
+- _Impacts_
 
 ### Speech
 
