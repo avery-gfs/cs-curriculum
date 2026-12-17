@@ -21,7 +21,9 @@ _(Be prepated to present on any of these days)_
 
 ## General Technical Presentation Tips
 
-_Don't focus on the code; focus on ideas, challenges, solutions, and impacts_.
+It's not about the code you wrote; _it's about the problem you solved_.
+
+Focus on ideas, challenges, solutions, and impacts.
 
 ### Speech
 
