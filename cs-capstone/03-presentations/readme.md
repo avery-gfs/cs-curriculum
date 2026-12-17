@@ -12,16 +12,21 @@ _(Be prepated to present on any of these days)_
 ## Requirements
 
 - [ ] Your presentation must use slides
-- [ ] You should include an intro slide showing your name and project title
+- [ ] You must include an intro slide showing your name and project title
 - [ ] Any code that you discuss must be presented in screenshots, in the slides
 - [ ] You must demo your program running before you present any code
-- [ ] You should discuss the development process, _including at least one
+- [ ] You must discuss the development process, _including at least one
       challenge that you faced_
 - [ ] You must disclose any use of AI to generate code or data
 
 ## General Technical Presentation Tips
 
-**Don't focus on the code; focus on ideas, challenges, and solutions**
+_Don't focus on the code; focus on:_
+
+- Ideas
+- Challenges
+- Solutions
+- Impacts
 
 ### Speech
 
