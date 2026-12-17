@@ -1,47 +1,67 @@
-# Presentation Guidelines
-
-We will hold presentations on the following day(s):
+# Formal Presentation Guidelines
 
 Your presentations should be around ____ minutes long.
 
+We will hold presentations on the following day(s):
+
+<br/>
+<br/>
+
+_(Be prepated to present on any of these days)_
+
 ## Requirements
 
-- Your presentation must use slides
-- You should include an intro slide showing your name and project title
-- You must demo your program running before you show any code
-- Any code that you discuss must be in screenshots, in the slides
-- You should discuss the development process, including one challenge that you
-  faced
-
-## Things for Avery to Remember
-
-- Give students enough time to present
-- Split presentations across multiple days
-- Don't do presentations on the last day of the semester
-- Have students submit slides
+- [ ] Your presentation must use slides
+- [ ] You should include an intro slide showing your name and project title
+- [ ] Any code that you discuss must be presented in screenshots, in the slides
+- [ ] You must demo your program running before you present any code
+- [ ] You should discuss the development process, _including at least one
+      challenge that you faced_
+- [ ] You must disclose any use of AI to generate code or data
 
 ## General Technical Presentation Tips
 
+**Don't focus on the code; focus on ideas, challenges, and solutions**
+
 ### Speech
 
-- Speak loudly and clearly, not too fast
-- Avoid technical jargon
+- Speak slowly, loudly, and clearly
+- Define any unfamiliar technical terms
+- Remember to breath
 - Look at your audience
-- Present with joy
+- Present with joy!
 
 ### Engagement
 
-- Ask your audience questions
-- Give your audience a chance to ask questions
 - Show the finished product early on
-- Clearly identify the problem or idea behind your work
 - Signpost (preview the structure of your talk)
 - Don't assume background knowledge
+- Ask your audience questions
+- Let your audience ask you questions (ideally at the end)
 - Tailor your presentation to your audience
 
 ### Content
 
-- Make sure your demos work and are bug free
+- Clearly identify the problem or idea behind your work
+- Highlight why your work is important or meaningful
+- Narrow down technical discussion to 1 or 2 key points
+- Prefer metaphors or examples over abstract technical descriptions
+
+### Slides
+
+- Avoid text-heavy slides
+- Prefer lists, diagrams, and images, over paragraphs of text
+- Use screenshots to present code
+- Consider using screen recordings in place of live demos
+
+### Setup
+
+- Make sure your demo works and is bug-free
 - Do any necessary setup before the talk starts
-- Avoid too much technical detail
-- Don't focus on the code; focus on ideas, challenges, and solutions
+
+## Things for Avery to Remember
+
+- Split presentations across multiple days
+- Leave enought time for setup and questions
+- Don't do presentations on the last day of the semester
+- Have students submit slides
