@@ -41,6 +41,7 @@ Focus on ideas, challenges, solutions, and impacts.
 - Ask your audience questions
 - Let your audience ask you questions (ideally at the end)
 - Tailor your presentation to your audience
+- Don't go hat-in-hand.
 
 ### Content
 
@@ -60,6 +61,25 @@ Focus on ideas, challenges, solutions, and impacts.
 
 - Make sure your demos work and are bug-free
 - Do any necessary setup before the talk starts
+
+## Tips for the Audience
+
+- Listen (audire)
+
+Text too small
+
+Apologizes for text being small
+
+Asks Avery how to make text larger
+
+Asks audience how to make text larger
+
+<ol type="A">
+  <li>Walk up to their laptop and press ctrl +</li>
+  <li>Say "Press ctrl +!"</li>
+  <li>Ask "Do you want me to help?"</li>
+  <li>Listen quietly</li>
+</ol>
 
 ## Things for Avery to Remember
 
