@@ -62,10 +62,10 @@ dictionary method._
 
 ---
 
-Next, choose one of the successors of the `.` character. This is the first word
-in the output sequence. Then, choose the next word at random from the list of
-words that follow the current word from the dictionary. Repeat this process to
-choose subsequent words for the output sequence. For example, using the
+Next, choose one of the successors of the `"."` character. This is the first
+word in the output sequence. Then, choose the next word at random from the list
+of words that follow the current word from the dictionary. Repeat this process
+to choose subsequent words for the output sequence. For example, using the
 following `successors` dictionary:
 
 ```py
@@ -83,28 +83,21 @@ following `successors` dictionary:
 }
 ```
 
-1. Choose a random word from `successors["."]` -> `sun`
-2. Choose a random word from `successors["sun"]` -> `sets`
-3. Choose a random word from `successors["sets"]` -> `slowly`
-4. Choose a random word from `successors["slowly"]` -> `today`
-5. Choose a random word from `successors["today"]` -> `sun`
-6. Choose a random word from `successors["sun"]` -> `shines`
-7. Choose a random word from `successors["shines"]` -> `warmly`
-8. Choose a random word from `successors["warmly"]` -> `today`
-9. Choose a random word from `successors["today"]` -> `.`
+1. Choose a random word from `successors["."]` -> `"sun"`
+2. Choose a random word from `successors["sun"]` -> `"sets"`
+3. Choose a random word from `successors["sets"]` -> `"slowly"`
+4. Choose a random word from `successors["slowly"]` -> `"today"`
+5. Choose a random word from `successors["today"]` -> `"sun"`
+6. Choose a random word from `successors["sun"]` -> `"shines"`
+7. Choose a random word from `successors["shines"]` -> `"warmly"`
+8. Choose a random word from `successors["warmly"]` -> `"today"`
+9. Choose a random word from `successors["today"]` -> `"."`
 
-Final Output:
+Generated sequence:
 
 ```
 sun sets slowly today sun shines warmly today .
 ```
-
----
-
-You should stop the generation process when these two conditions are true:
-
-1. The output sequence is at least 100 words long, **and**
-2. The final word in the sequence is `.`
 
 ---
 
@@ -117,6 +110,13 @@ words = ["well", "or", "and", "hollow", "sigh", "voice", "voice"]
 
 random.choice(words)  # A random word from the list
 ```
+
+---
+
+You should stop the generation process when these two conditions are true:
+
+1. The output sequence is at least 100 words long, **and**
+2. The final word in the sequence is `"."`
 
 ---
 

@@ -1,0 +1,7 @@
+must use slides, must submit slides
+time limit ahead of time
+split into multiple days for large classes, max 5 per day
+code must be in screenshots
+must start with demo of working project (can do longer demo at the end)
+must include name in slides, project title, and description
+must discuss development process, at least one challenge faced

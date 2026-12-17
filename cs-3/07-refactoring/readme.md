@@ -78,19 +78,6 @@ def sign(num):
     if num > 0:
         return "positive"
 
-    elif num < 0:
-        return "negative"
-
-    return "zero"
-```
-
----
-
-```py
-def sign(num):
-    if num > 0:
-        return "positive"
-
     if num < 0:
         return "negative"
 
@@ -124,11 +111,10 @@ def sign(num):
 ...
 
 ```py
-def sign(num):
-    return ["zero", "positive", "negative"][(num > 0) - (num < 0)]
+def sign(num):return["zero","positive","negative"][(num>0)-(num<0)]
 ```
 
-81 characters
+67 characters
 
 ...
 
